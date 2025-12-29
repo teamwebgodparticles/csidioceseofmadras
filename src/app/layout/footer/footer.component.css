@@ -1,0 +1,17 @@
+footer .footer-logo img {
+    max-height: 150px;
+}
+
+.footer-dark,
+.footer-dark .newsletter-style-02 input,
+.footer-dark p,
+.footer-dark a {
+    color: whitesmoke;
+    font-size: 15px;
+}
+.footer-dark,
+.footer-dark .newsletter-style-02 input,
+.footer-dark p,
+.footer-dark a:hover {
+    color: var(--yellow);
+}

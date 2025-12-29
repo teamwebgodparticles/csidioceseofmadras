@@ -1,0 +1,94 @@
+@import "datatables.net-dt/css/dataTables.dataTables.min.css";
+@import "datatables.net-responsive-dt/css/responsive.dataTables.min.css";
+
+.glass-card {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(31px);
+    -webkit-backdrop-filter: blur(31px);
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow:
+        0 8px 32px rgba(0, 0, 0, 0.1),
+        inset 0 1px 0 rgba(255, 255, 255, 0.5),
+        inset 0 -1px 0 rgba(255, 255, 255, 0.1),
+        inset 0 0 0px 0px rgba(255, 255, 255, 0);
+    position: relative;
+    overflow: hidden;
+}
+
+.glass-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(90deg,
+            transparent,
+            rgba(255, 255, 255, 0.8),
+            transparent);
+}
+
+.glass-card::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 1px;
+    height: 100%;
+    background: linear-gradient(180deg,
+            rgba(255, 255, 255, 0.8),
+            transparent,
+            rgba(255, 255, 255, 0.3));
+}
+
+.mission-card {
+    position: relative;
+    border-radius: 25px;
+    overflow: hidden;
+}
+
+
+.mission-overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    padding: 30px;
+    color: #fff;
+    align-items: center;
+}
+
+.tab-style-01 .nav-tabs .nav-link.active,
+.tab-style-01 .nav-tabs .nav-link.show,
+.tab-style-01 .nav-tabs .nav-link:hover {
+    color: var(--white);
+    background-color: var(--base-color);
+}
+
+.breadcrumb-item+.breadcrumb-item::before {
+    color: white !important;
+}
+
+.table {
+  thead th {
+    background-color: #f8fafc;
+    color: var(--yellow);
+    background-color: var(--base-color) !important;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.025em;
+    padding: 1rem 0.75rem;
+    border-top: none;
+    border-bottom: 1px solid #e2e8f0;
+  }
+
+  tbody td {
+    padding: 1.25rem 0.75rem;
+    color: #334155;
+    border-bottom: 1px solid #f1f5f9;
+    font-size: 0.875rem;
+  }
+}
